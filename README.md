@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ajitid](https://github.com/ajitid) in [ajitid/fzf-for-js](https://github.com/ajitid/fzf-for-js).** Imported under the **BSD-3-Clause** license with the original commit history, license, and credits preserved.
-
----
-
 # FZF for JavaScript
 
 [![Tests](https://github.com/ajitid/fzf-for-js/actions/workflows/main.yml/badge.svg?branch=dev)](https://github.com/ajitid/fzf-for-js/actions/workflows/main.yml)
